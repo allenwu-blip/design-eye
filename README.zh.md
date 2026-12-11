@@ -4,7 +4,7 @@
 
 [English](README.md)
 
-![自查拼图：全图、手机宽度、四块 100% 局部](examples/kettle_cast_eye.jpg)
+![自查拼图：全图、手机宽度、四块 100% 局部](examples/kettle_cast_sheet.jpg)
 
 一次真实运行：新开的 AI 会话，只装了这个 skill，看一张故意调偏色的产品图。它判「先改」，指出水壶本身发绿（表盘 G/R 1.12、B/R 0.74），背景和壶同一个色相，没有影子、壶太靠下（下边 90 像素、上边 210），还发现温度表写的是 °C、刻度却是华氏。全文在 [examples/kettle_review.md](examples/kettle_review.md)。
 

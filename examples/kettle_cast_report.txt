@@ -7,4 +7,4 @@ LUMINANCE median 236  p95 236  near-white 0.0%  near-black 0.0%
 EDGE busiest part vs inner top 0.0  bottom 0.0  left 0.0  right 0.0 | busy length % top 0.0  bottom 0.0  left 0.0  right 0.0
 FLAG EMPTY: low-detail cells at row 0 col 0. Check whether the space is intended.
 FLAG CAST: green over red is 1.15; check for a green cast unless the scene is meant to be green.
-SHEET examples/kettle_cast_eye.jpg  crops at [(748, 748), (561, 187), (187, 748), (0, 0)]  crop size 375px
+SHEET examples/kettle_cast_sheet.jpg  crops at [(748, 748), (561, 187), (187, 748), (0, 0)]  crop size 375px

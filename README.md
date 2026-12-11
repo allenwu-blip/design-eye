@@ -7,7 +7,7 @@ client reviews. You get a verdict, located fixes, and the numbers behind them.
 
 [中文说明](README.zh.md)
 
-![Review sheet: full view, phone-width view, four 100% crops](examples/kettle_cast_eye.jpg)
+![Review sheet: full view, phone-width view, four 100% crops](examples/kettle_cast_sheet.jpg)
 
 A real run, a fresh agent session with only this skill installed (shortened, full text in
 [examples/kettle_review.md](examples/kettle_review.md)):
