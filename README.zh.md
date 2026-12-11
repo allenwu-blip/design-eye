@@ -4,7 +4,9 @@
 
 [English](README.md)
 
-![自查拼图：全图、手机宽度、四块 100% 局部](examples/sample_promo_sheet.jpg)
+![自查拼图：全图、手机宽度、四块 100% 局部](examples/kettle_cast_eye.jpg)
+
+一次真实运行：新开的 AI 会话，只装了这个 skill，看一张故意调偏色的产品图。它判「先改」，指出水壶本身发绿（表盘 G/R 1.12、B/R 0.74），背景和壶同一个色相，没有影子、壶太靠下（下边 90 像素、上边 210），还发现温度表写的是 °C、刻度却是华氏。全文在 [examples/kettle_review.md](examples/kettle_review.md)。
 
 ## 为什么做这个
 
@@ -17,7 +19,7 @@
 | `SKILL.md` | AI 照着做的说明。Claude Code 和其他读 `SKILL.md` 的 AI 会自动加载。 |
 | `scripts/eye_check.py` | 量图、存拼图。只要 Python 3 和 Pillow，不联网。 |
 | `references/checklist.md` | 20 个问题，中英对照。 |
-| `examples/` | 两张我们自己的图，附脚本输出和拼图。 |
+| `examples/` | 我们自己的示例图，附脚本输出、拼图和一份完整的 AI 审稿。 |
 
 脚本会打出：
 
@@ -118,6 +120,10 @@ Checklist notes：答了的题，每题一行，编号照清单
 ## 隐私
 
 全部在你自己电脑上跑。脚本只读图、在旁边存拼图，不发任何网络请求。
+
+## 致谢
+
+`examples/` 里的水壶是 [Poly Haven](https://polyhaven.com) 的「Vintage Electric Kettle」模型（CC0），偏色是我们加的。
 
 ## 许可
 

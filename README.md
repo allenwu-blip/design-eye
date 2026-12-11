@@ -7,17 +7,27 @@ client reviews. You get a verdict, located fixes, and the numbers behind them.
 
 [中文说明](README.zh.md)
 
-![Review sheet: full view, phone-width view, four 100% crops](examples/sample_promo_sheet.jpg)
+![Review sheet: full view, phone-width view, four 100% crops](examples/kettle_cast_eye.jpg)
+
+A real run, a fresh agent session with only this skill installed (shortened, full text in
+[examples/kettle_review.md](examples/kettle_review.md)):
 
 ```
-Verdict: Fix first. The bottom-right ninth is nearly empty and two lines of small text vanish at phone width.
+Verdict: Fix first. The kettle and the background are both tinted green, and the kettle
+has no shadow. That makes it look like a sickly cutout floating on a backdrop of almost
+the same colour.
 
-Top fixes:
-1. Row 2 col 2 is EMPTY (detail 3.4) → move the "Built from your files" card down or add a supporting line there.
-2. The note under the buttons turns into a grey line in the 390 px view → set it at least 1.5x larger or cut it from the image.
+1. The kettle itself is green, not just the background. The dial face should be cream,
+   but it measures G/R 1.12, B/R 0.74 ... Fix: set white balance on the dial face, or
+   lower the green channel in Curves until G/R is about 1.0.
+2. The background is the same hue as the kettle ... use a neutral off-white or light grey.
+3. There's no shadow, and the kettle sits low. The bottom margin is 90 px against 210 px
+   at the top ... add a contact shadow, move the kettle up about 60 px.
+4. The edges show it's a 3D model ... add subdivision on the rim, handle and knob.
+5. The thermometer dial is wrong. It says °C, but the numbers are Fahrenheit.
 
-Measured: 1200x630, row 2 col 2 EMPTY, G/R 1.03, B/R 1.04, median 241, p95 255.
-The 14% near-white share is expected for a white page, not a highlight problem.
+Measured: 1500x1500, G/R 1.15, B/R 0.82, one EMPTY cell (top-left, normal space around
+a centred product).
 ```
 
 ## Why
@@ -35,7 +45,7 @@ the agent look the way the client will: at phone width, at 100%, and with number
 | `SKILL.md` | Instructions the agent follows. Loaded automatically by Claude Code and other agents that read `SKILL.md`. |
 | `scripts/eye_check.py` | Measures the image and saves the review sheet. Python 3 and Pillow only. No network. |
 | `references/checklist.md` | The 20 questions, in English and Chinese. |
-| `examples/` | Two of our own images with the script output and sheet. |
+| `examples/` | Our own sample images with the script output, the sheet, and one full agent review. |
 
 The script prints:
 
@@ -150,6 +160,10 @@ Every fix says what, where and how. Every number comes from the script output.
 
 Everything runs on your machine. The script reads the image file and writes the
 sheet next to it. It makes no network requests.
+
+## Credits
+
+The kettle in `examples/` is the "Vintage Electric Kettle" model from [Poly Haven](https://polyhaven.com) (CC0). The tint is ours.
 
 ## License
 

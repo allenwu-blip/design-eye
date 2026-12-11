@@ -1,0 +1,10 @@
+IMAGE 1500x1500
+ROW 0 hue 91 sat 0.99 light 0.86 detail 1.1 EMPTY | hue 90 sat 0.46 light 0.74 detail 6.1 | hue 91 sat 0.92 light 0.85 detail 1.6
+ROW 1 hue 89 sat 0.55 light 0.77 detail 3.4 | hue 77 sat 0.21 light 0.44 detail 10.1 | hue 90 sat 0.66 light 0.8 detail 2.0
+ROW 2 hue 90 sat 0.46 light 0.74 detail 3.3 | hue 77 sat 0.2 light 0.48 detail 6.3 | hue 87 sat 0.43 light 0.72 detail 4.4
+COLOUR mean RGB [184, 212, 151]  G/R 1.15  B/R 0.82
+LUMINANCE median 236  p95 236  near-white 0.0%  near-black 0.0%
+EDGE busiest part vs inner top 0.0  bottom 0.0  left 0.0  right 0.0 | busy length % top 0.0  bottom 0.0  left 0.0  right 0.0
+FLAG EMPTY: low-detail cells at row 0 col 0. Check whether the space is intended.
+FLAG CAST: green over red is 1.15; check for a green cast unless the scene is meant to be green.
+SHEET examples/kettle_cast_eye.jpg  crops at [(748, 748), (561, 187), (187, 748), (0, 0)]  crop size 375px
