@@ -1,0 +1,9 @@
+IMAGE 1280x900
+ROW 0 hue 205 sat 0.21 light 0.95 detail 11.5 | hue 210 sat 0.14 light 0.95 detail 21.8 | hue 205 sat 0.24 light 0.96 detail 8.1
+ROW 1 hue 206 sat 0.19 light 0.95 detail 8.8 | hue 209 sat 0.11 light 0.97 detail 9.0 | hue 201 sat 0.25 light 0.96 detail 4.2
+ROW 2 hue 205 sat 0.2 light 0.95 detail 9.3 | hue 208 sat 0.16 light 0.97 detail 8.1 | hue 197 sat 0.28 light 0.94 detail 3.2
+COLOUR mean RGB [241, 244, 246]  G/R 1.01  B/R 1.02
+LUMINANCE median 249  p95 255  near-white 47.98%  near-black 0.0%
+EDGE busiest part vs inner top 0.7  bottom 0.94  left 0.31  right 0.31 | busy length % top 3.9  bottom 20.7  left 0.2  right 0.2
+NOTE no measured flags; still do the visual pass
+SHEET sample_webpage_sheet.jpg  crops at [(336, 0), (448, 448), (672, 0), (112, 336)]  crop size 225px

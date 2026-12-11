@@ -1,0 +1,9 @@
+IMAGE 1200x630
+ROW 0 hue 205 sat 0.16 light 0.9 detail 10.6 | hue 204 sat 0.17 light 0.92 detail 10.2 | hue 197 sat 0.24 light 0.93 detail 10.3
+ROW 1 hue 191 sat 0.26 light 0.84 detail 20.8 | hue 191 sat 0.21 light 0.9 detail 20.9 | hue 183 sat 0.26 light 0.93 detail 8.5
+ROW 2 hue 206 sat 0.19 light 0.92 detail 9.5 | hue 206 sat 0.19 light 0.93 detail 8.0 | hue 206 sat 0.25 light 0.95 detail 3.4 EMPTY
+COLOUR mean RGB [228, 235, 238]  G/R 1.03  B/R 1.04
+LUMINANCE median 241  p95 255  near-white 14.1%  near-black 0.0%
+EDGE busiest part vs inner top 1.49  bottom 0.0  left 0.31  right 0.31 | busy length % top 9.2  bottom 0.0  left 0.3  right 0.3
+FLAG EMPTY: low-detail cells at row 2 col 2. Check whether the space is intended.
+SHEET sample_promo_sheet.jpg  crops at [(702, 234), (312, 156), (78, 156), (936, 0)]  crop size 157px
